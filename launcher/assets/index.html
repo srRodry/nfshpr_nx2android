@@ -833,7 +833,7 @@
         ];
 
         // =========================================================================
-        // 3.5 ЛОКАЛИЗАЦИЯ ИНТЕРФЕЙСА (RU / EN)
+        // 3.5 ЛОКАЛИЗАЦИЯ ИНТЕРФЕЙСА (RU / EN / PT-BR)
         // =========================================================================
         const i18nDict = {
             ru: {
@@ -1017,6 +1017,97 @@
                 toastLayoutReset: 'Layout Reset',
                 toastLayoutResetSub: 'Default HUD positions restored',
                 openSettingsTitle: 'Open graphics settings'
+            },
+            pt: {
+                play: 'JOGAR',
+                settings: 'CONFIGURAÇÕES',
+                downloadLog: 'BAIXAR LOG',
+                tabControls: 'Controles',
+                tabGraphics: 'Gráficos',
+                toMain: 'Menu principal',
+                back: 'Voltar',
+                reset: 'Redefinir',
+                configure: 'Personalizar',
+                off: 'Desligado',
+                on: 'Ligado',
+                fsrOff: 'FSR desligado',
+                fsrQuality: 'FSR Qualidade',
+                fsrBalanced: 'FSR Equilibrado',
+                fsrPerf: 'FSR Desempenho',
+                quality: 'Qualidade',
+                balanced: 'Equilibrado',
+                perf: 'Desempenho',
+                noLimit: 'Sem limite',
+                noLimitFps: 'FPS sem limite',
+                low: 'Baixo',
+                medium: 'Médio',
+                high: 'Alto',
+                lowF: 'Baixa',
+                mediumF: 'Média',
+                highF: 'Alta',
+                device: 'Dispositivo de entrada',
+                touch: 'Toque',
+                gamepad: 'Controle',
+                steerType: 'Modo de direção',
+                buttons: 'Botões',
+                stick: 'Analógico',
+                gyro: 'Giroscópio',
+                hudLayout: 'Layout dos botões do HUD',
+                deadzone: 'Zona morta',
+                sensitivity: 'Sensibilidade',
+                hudOpacity: 'Opacidade dos botões',
+                hudSize: 'Tamanho dos botões',
+                autoGas: 'Aceleração automática',
+                vibration: 'Vibração',
+                resolution: 'Resolução',
+                renderScale: 'Escala de renderização',
+                shadowScale: 'Escala das sombras',
+                texQuality: 'Qualidade das texturas',
+                reflQuality: 'Reflexos dos carros',
+                mirrorQuality: 'Retrovisor',
+                reflHigh: 'Alto',
+                reflMed: '½ taxa',
+                reflLow: '128px',
+                mirrorLow: '⅓ taxa',
+                vkUbwc: 'Compressão AFBC',
+                vkCbDraws: 'Fila paralela da GPU',
+                vkPassTimes: 'Perfilador de passes da GPU',
+                logBtn: 'Log',
+                gpuMemMode: 'Memória da GPU (PanVK)',
+                gpuMemSmart: 'Inteligente',
+                gpuMemZc: 'Zero-Copy',
+                gpuMemCached: 'Cache na CPU',
+                fsrSharpness: 'Nitidez do FSR',
+                fpsLimit: 'Limite de FPS',
+                shadows: 'Sombras dinâmicas',
+                aniso: 'Filtragem anisotrópica',
+                aa: 'Anti-aliasing',
+                reflections: 'Reflexos',
+                drawDistance: 'Detalhe do mundo',
+                vulkanDriver: 'Driver Vulkan',
+                system: 'Sistema',
+                panvkLinear: 'PanVK: buffers lineares da janela',
+                panvkJm: 'PanVK: driver com patch JM',
+                panvkDeferClears: 'PanVK: adiar limpezas fora da tela',
+                panvkHostQueryReset: 'PanVK: redefinir consultas na CPU',
+                vkNativeR32f: 'Vulkan: alvos R32F nativos',
+                vkAsyncPipe: 'Vulkan: aquecimento de pipelines em segundo plano',
+                shaderCache: 'Cache de shaders',
+                presetRace: 'Corrida',
+                presetMenu: 'Menu / Garagem',
+                atlasBtn: 'Atlas de botões',
+                exportAtlasPng: 'Atlas PNG completo',
+                launchTitle: 'Iniciando Vulkan / nx2android',
+                cancel: 'Cancelar',
+                launchStep1: 'Inicializando o driver Vulkan...',
+                launchStep2: 'Configurando renderização {res} e FSR...',
+                launchStep3: 'Compilando o cache de shaders SPIR-V...',
+                launchStep4: 'Entrando em Seacrest County...',
+                toastVulkanReady: 'Vulkan pronto',
+                toastLogSaved: 'Log salvo',
+                toastLayoutReset: 'Layout redefinido',
+                toastLayoutResetSub: 'Posições padrão do HUD restauradas',
+                openSettingsTitle: 'Abrir configurações gráficas'
             }
         };
 
@@ -1033,6 +1124,19 @@
             btnPlus: 'Button +', btnR: 'Bumper R', btnZR: 'Trigger ZR'
         };
 
+        const hudNodeLabelsPt = {
+            steerLeft: 'Virar à esquerda', steerRight: 'Virar à direita', analogStick: 'Analógico', gyroBadge: 'Giroscópio',
+            gas: 'Acelerar', brake: 'Freio', handbrake: 'Freio de mão', nitro: 'Nitro',
+            empWeapon: 'PEM', spikeStrip: 'Faixa de espinhos', roadblock: 'Bloqueio', heli: 'Helicóptero',
+            turbo: 'Turbo', jammer: 'Bloqueador', siren: 'Sirene', headlights: 'Faróis',
+            pause: 'Pausa', camera: 'Câmera', lookBack: 'Olhar para trás', musicSkip: 'Próxima faixa',
+            navUp: 'D-Pad cima', navDown: 'D-Pad baixo', navLeft: 'D-Pad esquerda', navRight: 'D-Pad direita',
+            stickLeft: 'Analógico esquerdo (L)', stickRight: 'Analógico direito (R)',
+            actY: 'Botão Y', actX: 'Botão X', actB: 'Botão B', actA: 'Botão A',
+            btnZL: 'Gatilho ZL', btnL: 'Botão L', btnMinus: 'Botão −',
+            btnPlus: 'Botão +', btnR: 'Botão R', btnZR: 'Gatilho ZR'
+        };
+
         function t(key) {
             const lang = state.lang || 'ru';
             return (i18nDict[lang] && i18nDict[lang][key]) || i18nDict.ru[key] || key;
@@ -1040,11 +1144,12 @@
 
         function getHudNodeLabel(btn) {
             if (state.lang === 'en' && hudNodeLabelsEn[btn.id]) return hudNodeLabelsEn[btn.id];
+            if (state.lang === 'pt' && hudNodeLabelsPt[btn.id]) return hudNodeLabelsPt[btn.id];
             return btn.label;
         }
 
         function toggleLanguage() {
-            state.lang = state.lang === 'ru' ? 'en' : 'ru';
+            state.lang = state.lang === 'ru' ? 'en' : (state.lang === 'en' ? 'pt' : 'ru');
             renderApp();
         }
 
@@ -1052,7 +1157,7 @@
         // 4. СОСТОЯНИЕ ПРИЛОЖЕНИЯ (ЕДИНЫЙ ИСТОЧНИК ДАННЫХ ДЛЯ ВСЕХ ЭКРАНОВ)
         // =========================================================================
         const state = {
-            lang: 'ru',              // 'ru' | 'en'
+            lang: (navigator.language || '').toLowerCase().startsWith('pt') ? 'pt' : 'ru', // 'ru' | 'en' | 'pt'
             inGame: false,           // true when opened from in-game MENU overlay
             viewMode: 'single',      // 'single' | 'collage'
             currentScreen: 'main',   // 'main' | 'controls' | 'graphics' | 'hud'
@@ -1153,7 +1258,7 @@
                         <div class="flex items-center gap-1.5">
                             <button type="button" onclick="toggleLanguage()"
                                 class="hp-tap-target px-2.5 py-1.5 bg-white/8 hover:bg-white/16 border border-white/20 rounded font-mono text-[11px] font-bold text-slate-200 hover:text-white cursor-pointer">
-                                ${state.lang === 'ru' ? 'RU / EN' : 'EN / RU'}
+                                ${state.lang === 'pt' ? 'PT / RU' : (state.lang === 'ru' ? 'RU / EN' : 'EN / PT')}
                             </button>
 
                             ${state.inGame ? `
@@ -1163,11 +1268,11 @@
                                 </button>
                                 <button type="button" onclick="startGameLaunch()"
                                     class="hp-tap-target px-3 py-1.5 bg-amber-600/80 hover:bg-amber-500 border border-amber-300/40 rounded text-[11px] font-extrabold uppercase tracking-wider text-white cursor-pointer">
-                                    ${state.lang === 'ru' ? '↻ Перезапуск' : '↻ Restart'}
+                                    ${state.lang === 'pt' ? '↻ Reiniciar' : (state.lang === 'ru' ? '↻ Перезапуск' : '↻ Restart')}
                                 </button>
                                 <button type="button" onclick="returnToRunningGame()"
                                     class="hp-tap-target px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-500 border border-emerald-300/50 rounded text-[11px] font-extrabold uppercase tracking-wider text-white cursor-pointer">
-                                    ${state.lang === 'ru' ? '↩ В игру' : '↩ Resume'}
+                                    ${state.lang === 'pt' ? '↩ Voltar ao jogo' : (state.lang === 'ru' ? '↩ В игру' : '↩ Resume')}
                                 </button>
                             ` : `
                                 <button type="button" onclick="navigateTo('main')"
@@ -1180,14 +1285,14 @@
                     ${(state.inGame || activeTab === 'graphics') ? `
                         <div class="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] text-slate-300 flex flex-wrap items-center justify-between gap-2">
                             <span>${state.inGame
-                                ? (state.lang === 'ru' ? 'Пауза • Логи сохраняются в Games/NFSHPR/logs/' : 'Paused • Logs saved to Games/NFSHPR/logs/')
-                                : (state.lang === 'ru' ? 'Логи автосохраняются в /sdcard/Games/NFSHPR/logs/' : 'Logs auto-saved to /sdcard/Games/NFSHPR/logs/')}</span>
+                                ? (state.lang === 'pt' ? 'Pausado • Logs salvos em Games/NFSHPR/logs/' : (state.lang === 'ru' ? 'Пауза • Логи сохраняются в Games/NFSHPR/logs/' : 'Paused • Logs saved to Games/NFSHPR/logs/'))
+                                : (state.lang === 'pt' ? 'Logs salvos automaticamente em /sdcard/Games/NFSHPR/logs/' : (state.lang === 'ru' ? 'Логи автосохраняются в /sdcard/Games/NFSHPR/logs/' : 'Logs auto-saved to /sdcard/Games/NFSHPR/logs/'))}</span>
                             <span class="flex items-center gap-2 font-mono text-[10px]">
                                 <span class="text-orange-300">🚀 FPS</span>
                                 ${state.inGame ? `
-                                    <span class="text-emerald-300">⚡ ${state.lang === 'ru' ? 'Сразу' : 'Live'}</span>
-                                    <span class="text-amber-300">↻ ${state.lang === 'ru' ? 'Рестарт' : 'Restart'}</span>
-                                    <span class="text-slate-400">🔒 ${state.lang === 'ru' ? 'До запуска' : 'Locked'}</span>
+                                    <span class="text-emerald-300">⚡ ${state.lang === 'pt' ? 'Ao vivo' : (state.lang === 'ru' ? 'Сразу' : 'Live')}</span>
+                                    <span class="text-amber-300">↻ ${state.lang === 'pt' ? 'Reiniciar' : (state.lang === 'ru' ? 'Рестарт' : 'Restart')}</span>
+                                    <span class="text-slate-400">🔒 ${state.lang === 'pt' ? 'Antes de iniciar' : (state.lang === 'ru' ? 'До запуска' : 'Locked')}</span>
                                 ` : ''}
                             </span>
                         </div>
@@ -1207,11 +1312,11 @@
             }
             if (state.inGame) {
                 if (m === 'live') {
-                    icons += `<span class="ml-1 text-[11px] text-emerald-300 shrink-0" title="${state.lang === 'ru' ? 'Применяется сразу' : 'Applies live'}">⚡</span>`;
+                    icons += `<span class="ml-1 text-[11px] text-emerald-300 shrink-0" title="${state.lang === 'pt' ? 'Aplica ao vivo' : (state.lang === 'ru' ? 'Применяется сразу' : 'Applies live')}">⚡</span>`;
                 } else if (m === 'restart') {
-                    icons += `<span class="ml-1 text-[11px] text-amber-300 shrink-0" title="${state.lang === 'ru' ? 'Нужен перезапуск' : 'Needs restart'}">↻</span>`;
+                    icons += `<span class="ml-1 text-[11px] text-amber-300 shrink-0" title="${state.lang === 'pt' ? 'Precisa reiniciar' : (state.lang === 'ru' ? 'Нужен перезапуск' : 'Needs restart')}">↻</span>`;
                 } else if (locked) {
-                    icons += `<span class="ml-1 text-[11px] text-slate-400 shrink-0" title="${state.lang === 'ru' ? 'Только до запуска' : 'Before launch only'}">🔒</span>`;
+                    icons += `<span class="ml-1 text-[11px] text-slate-400 shrink-0" title="${state.lang === 'pt' ? 'Somente antes de iniciar' : (state.lang === 'ru' ? 'Только до запуска' : 'Before launch only')}">🔒</span>`;
                 }
             }
             return `
@@ -1310,12 +1415,12 @@
                                     <span class="font-mono text-[11px] font-bold text-white whitespace-nowrap">${getTelemetrySummary()}</span>
                                 </button>
 
-                                <button type="button" onclick="toggleLanguage()" title="Сменить язык / Switch language"
+                                <button type="button" onclick="toggleLanguage()" title="Сменить язык / Switch language / Trocar idioma"
                                     class="hp-btn-glass px-3 py-1.5 flex items-center gap-1.5 cursor-pointer whitespace-nowrap">
                                     <svg class="w-3.5 h-3.5 text-[#66b5ff] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
                                     </svg>
-                                    <span class="font-mono text-[11px] font-extrabold text-white">${state.lang === 'ru' ? 'RU' : 'EN'}</span>
+                                    <span class="font-mono text-[11px] font-extrabold text-white">${state.lang === 'pt' ? 'PT' : (state.lang === 'ru' ? 'RU' : 'EN')}</span>
                                 </button>
                             </div>
                         </div>
@@ -1476,9 +1581,9 @@
         function renderGraphicsScreen() {
             const g = state.graphics;
             const animClass = state.animateScreen ? 'screen-enter' : '';
-            const gmemLabel = state.lang === 'ru' ? 'GMEM (Память тайлов)' : 'GMEM (Tile Memory)';
-            const gmemOnLabel = state.lang === 'ru' ? 'Вкл (Adreno)' : 'On (Adreno)';
-            const gmemOffLabel = state.lang === 'ru' ? 'Выкл (MTK)' : 'Off (MTK)';
+            const gmemLabel = state.lang === 'pt' ? 'GMEM (Memória de blocos)' : (state.lang === 'ru' ? 'GMEM (Память тайлов)' : 'GMEM (Tile Memory)');
+            const gmemOnLabel = state.lang === 'pt' ? 'Ligado (Adreno)' : (state.lang === 'ru' ? 'Вкл (Adreno)' : 'On (Adreno)');
+            const gmemOffLabel = state.lang === 'pt' ? 'Desligado (MTK)' : (state.lang === 'ru' ? 'Выкл (MTK)' : 'Off (MTK)');
             return `
                 <div class="device-screen">
                     ${renderWallpaperLayers()}
@@ -2397,7 +2502,7 @@
             if (format === 'svg') {
                 const blob = new Blob([svgCode], { type: 'image/svg+xml;charset=utf-8' });
                 triggerDownload(blob, `nfshp_hud_${found.id}.svg`);
-                showFacetedToast('SVG сохранён', `nfshp_hud_${found.id}.svg`, 'scpd');
+                showFacetedToast(state.lang === 'pt' ? 'SVG salvo' : (state.lang === 'en' ? 'SVG saved' : 'SVG сохранён'), `nfshp_hud_${found.id}.svg`, 'scpd');
                 return;
             }
 
@@ -2413,7 +2518,7 @@
                 c.toBlob(pngBlob => {
                     if (pngBlob) {
                         triggerDownload(pngBlob, `nfshp_hud_${found.id}.png`);
-                        showFacetedToast('PNG сохранён', `${found.name} • 128×128`, 'racer');
+                        showFacetedToast(state.lang === 'pt' ? 'PNG salvo' : (state.lang === 'en' ? 'PNG saved' : 'PNG сохранён'), `${found.name} • 128×128`, 'racer');
                     }
                 }, 'image/png');
             };
@@ -2452,7 +2557,7 @@
                 c.toBlob(pngBlob => {
                     if (pngBlob) {
                         triggerDownload(pngBlob, `nfshp_hud_atlas_${allButtons.length}.png`);
-                        showFacetedToast('Атлас PNG сохранён', `${allButtons.length} кнопок • ${width}×${height}`, 'confirm');
+                        showFacetedToast(state.lang === 'pt' ? 'Atlas PNG salvo' : (state.lang === 'en' ? 'PNG atlas saved' : 'Атлас PNG сохранён'), `${allButtons.length} ${state.lang === 'pt' ? 'botões' : (state.lang === 'en' ? 'buttons' : 'кнопок')} • ${width}×${height}`, 'confirm');
                     }
                 }, 'image/png');
             };
@@ -2578,7 +2683,7 @@
                 state.customBgUrl = e.target.result;
                 document.getElementById('btnResetCustomBg').classList.remove('hidden');
                 renderApp();
-                showFacetedToast('Фон обновлён', sourceLabel || file.name || 'Изображение', 'scpd');
+                showFacetedToast(state.lang === 'pt' ? 'Fundo atualizado' : (state.lang === 'en' ? 'Background updated' : 'Фон обновлён'), sourceLabel || file.name || (state.lang === 'pt' ? 'Imagem' : (state.lang === 'en' ? 'Image' : 'Изображение')), 'scpd');
             };
             reader.readAsDataURL(file);
         }
@@ -2594,7 +2699,7 @@
             document.getElementById('bgUploadInput').value = '';
             document.getElementById('btnResetCustomBg').classList.add('hidden');
             renderApp();
-            showFacetedToast('Фон сброшен', 'Стандартный тёмный фон', 'scpd');
+            showFacetedToast(state.lang === 'pt' ? 'Fundo redefinido' : (state.lang === 'en' ? 'Background reset' : 'Фон сброшен'), state.lang === 'pt' ? 'Fundo escuro padrão' : (state.lang === 'en' ? 'Default dark background' : 'Стандартный тёмный фон'), 'scpd');
         }
 
         // Поддержка вставки скриншота из буфера обмена (Ctrl+V / Cmd+V)
@@ -2606,7 +2711,7 @@
                     const file = items[i].getAsFile();
                     if (file) {
                         event.preventDefault();
-                        loadBackgroundFromFile(file, 'Вставлено из буфера (Ctrl+V)');
+                        loadBackgroundFromFile(file, state.lang === 'pt' ? 'Colado da área de transferência (Ctrl+V)' : (state.lang === 'en' ? 'Pasted from clipboard (Ctrl+V)' : 'Вставлено из буфера (Ctrl+V)'));
                         break;
                     }
                 }
